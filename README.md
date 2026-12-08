@@ -31,3 +31,9 @@ Der Original-Mod wird nicht verändert. Beide Mods müssen aktiv sein.
 ---
 
 <img width="512" height="512" alt="grafik" src="https://github.com/user-attachments/assets/3ac7641e-f35f-4296-a35e-3d71b5182fc8" />
+
+---
+
+<img width="1600" height="900" alt="grafik" src="https://github.com/user-attachments/assets/d598b19d-9442-4014-8f48-82adaef00dab" />
+<img width="1600" height="900" alt="grafik" src="https://github.com/user-attachments/assets/6ccee128-2079-4e9f-b2f5-ff2ecef41ac1" />
+
