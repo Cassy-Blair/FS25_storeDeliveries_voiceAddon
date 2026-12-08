@@ -1,4 +1,6 @@
 # Store-Deliveries---Voice-Addon
+![GitHub Downloads](https://img.shields.io/github/downloads/Cassy-Blair/Store-Deliveries---Voice-Addon/total)
+
 Addon for the mod "Store Deliveries" by ViperGTS96 (required).  
 Replaces the original sounds with voice announcements in the language selected in the game settings.  
 Included languages: German, English, French, Italian. All other game languages use the English voice.  
