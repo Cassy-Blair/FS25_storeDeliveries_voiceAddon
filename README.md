@@ -1,5 +1,5 @@
 # Store-Deliveries---Voice-Addon
-![GitHub Downloads](https://badgen.net/github/releases/Cassy-Blair/Store-Deliveries---Voice-Addon)
+![GitHub Downloads](https://badgen.net/github/assets-dl/Cassy-Blair/Store-Deliveries---Voice-Addon)
 ---
 Addon for the mod "Store Deliveries" by ViperGTS96 (required).  
 Replaces the original sounds with voice announcements in the language selected in the game settings.  
