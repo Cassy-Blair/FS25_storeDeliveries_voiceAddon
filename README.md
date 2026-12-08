@@ -23,7 +23,7 @@ Der Original-Mod wird nicht verändert. Beide Mods müssen aktiv sein.
 ---
 
 ### 📥 Download & Installation (DE)
-1. Klicke rechts auf **[Releases](../../releases/latest)** (oder direkt auf den Link).
+1. Klicke rechts auf **[Releases](https://github.com/Cassy-Blair/FS25_storeDeliveries_voiceAddon/releases/latest)** (oder direkt auf den Link).
 2. Lade dort unter **Assets** die Datei **`FS25_storeDeliveries_voiceAddon.zip`** herunter *(nicht die Source-Code-Dateien)*.
 3. Schiebe die `.zip`-Datei unentpackt in deinen LS25-`mods`-Ordner.
 
